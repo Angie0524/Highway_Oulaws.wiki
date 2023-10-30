@@ -1,6 +1,6 @@
 Welcome to the Highway_Oulaws wiki!
 
-Oskar
+# Oskar
 I coded the coin system in the game.
 I made sure that the time interval between coins was suitable for the game.
 I got the picture reference for the coins in game.
