@@ -1,1 +1,1 @@
-My role was to code the MAIN MENU and the COMPLETION OF THE LEVEL. I made sure that the code worked properly. 
+My role was to code the main menu and the completion level message on the screen. My responsibility was to make sure that the code workes properly, and to make sure that my code is readble and understandable by others as well, which is why i used comments to make it clear which code represents what. 
